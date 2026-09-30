@@ -14,27 +14,27 @@ The tools are designed to be useful without needing access to your manuscript or
 
 **New to TLC Storyworks?**
 
-→ **[[Getting Started](https://github.com/tlcstoryworks/writer-tools/wiki/Getting-Started)](Getting-Started)**
+→ [[Getting Started]]
 
 **Looking for the current timer?**
 
-→ **[[Writing Stream Timer](https://github.com/tlcstoryworks/writer-tools/wiki/Writing-Stream-Timer)](Writing-Stream-Timer)**
+→ [[Writing Stream Timer]]
 
 **Want to use a tool with OBS or Streamlabs?**
 
-→ **[[OBS & Streamlabs](https://github.com/tlcstoryworks/writer-tools/wiki/OBS-and-Streamlabs)](OBS-and-Streamlabs)**
+→ [[OBS & Streamlabs]]
 
 **Want to embed a tool on your website or another workspace?**
 
-→ **[[Website Embeds](https://github.com/tlcstoryworks/writer-tools/wiki/Website-Embeds)](Website-Embeds)**
+→ [[Website Embeds]]
 
 **Interested in accessibility?**
 
-→ **[[Accessibility](https://github.com/tlcstoryworks/writer-tools/wiki/Accessibility)](Accessibility)**
+→ [[Accessibility]]
 
 **Want to customize or fork the tools?**
 
-→ **[[Customization](https://github.com/tlcstoryworks/writer-tools/wiki/Customization)](Customization)**
+→ [[Customization]]
 
 ## 🛠️ Current tools
 
@@ -52,7 +52,7 @@ The timer supports:
 * Transparent website embeds
 * Local configuration saved in your browser
 
-→ **[[Writing Stream Timer documentation](https://github.com/tlcstoryworks/writer-tools/wiki/Writing-Stream-Timer)](Writing-Stream-Timer)**
+→ [[Writing Stream Timer]]
 
 ### More tools are coming
 
@@ -87,7 +87,7 @@ We're working toward tools that support:
 * Different physical, sensory, and cognitive needs
 * Optional visual effects and displays
 
-→ **[[Accessibility](https://github.com/tlcstoryworks/writer-tools/wiki/Accessibility)](Accessibility)**
+→ [[Accessibility]]
 
 If something doesn't work well with your accessibility needs, we'd like to know about it.
 
@@ -97,11 +97,11 @@ TLC Storyworks is an open community project.
 
 **Have an idea or want to talk something through?**
 
-→ **[[GitHub Discussions](https://github.com/tlcstoryworks/writer-tools/discussions)](https://github.com/tlcstoryworks/writer-tools/discussions)**
+→ [[GitHub Discussions](https://github.com/tlcstoryworks/writer-tools/discussions)](https://github.com/tlcstoryworks/writer-tools/discussions)
 
 **Found a bug or have a specific change that needs to be tracked?**
 
-→ **[[GitHub Issues](https://github.com/tlcstoryworks/writer-tools/issues)](https://github.com/tlcstoryworks/writer-tools/issues)**
+→ [[GitHub Issues](https://github.com/tlcstoryworks/writer-tools/issues)](https://github.com/tlcstoryworks/writer-tools/issues)
 
 A good rule of thumb:
 
@@ -111,16 +111,16 @@ If you're not sure where something belongs, start a Discussion. We can always fi
 
 ## 📚 Documentation
 
-Use the links below to explore the wiki:
-
-* [[Getting Started](https://github.com/tlcstoryworks/writer-tools/wiki/Getting-Started)](Getting-Started)
-* [[Writing Stream Timer](https://github.com/tlcstoryworks/writer-tools/wiki/Writing-Stream-Timer)](Writing-Stream-Timer)
-* [[Accessibility](https://github.com/tlcstoryworks/writer-tools/wiki/Accessibility)](Accessibility)
-* [[Customization](https://github.com/tlcstoryworks/writer-tools/wiki/Customization)](Customization)
-* [[Contributing](https://github.com/tlcstoryworks/writer-tools/wiki/Contributing)](Contributing)
-* [[Roadmap](https://github.com/tlcstoryworks/writer-tools/wiki/Roadmap)](Roadmap)
-* [[FAQ](https://github.com/tlcstoryworks/writer-tools/wiki/FAQ)](FAQ)
-* [[Community Guidelines](https://github.com/tlcstoryworks/writer-tools/wiki/Community-Guidelines)](Community-Guidelines)
+* [[Getting Started]]
+* [[Writing Stream Timer]]
+* [[Accessibility]]
+* [[Customization]]
+* [[OBS & Streamlabs]]
+* [[Website Embeds]]
+* [[Contributing]]
+* [[Roadmap]]
+* [[FAQ]]
+* [[Community Guidelines]]
 
 Some pages may not exist yet. That's okay! The wiki will grow alongside the tools.
 
