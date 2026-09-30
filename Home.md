@@ -97,12 +97,10 @@ TLC Storyworks is an open community project.
 
 **Have an idea or want to talk something through?**
 
-→ [[GitHub Discussions](https://github.com/tlcstoryworks/writer-tools/discussions)](https://github.com/tlcstoryworks/writer-tools/discussions)
-
+→ [GitHub Discussions](https://github.com/tlcstoryworks/writer-tools/discussions)
 **Found a bug or have a specific change that needs to be tracked?**
 
-→ [[GitHub Issues](https://github.com/tlcstoryworks/writer-tools/issues)](https://github.com/tlcstoryworks/writer-tools/issues)
-
+→ [GitHub Issues](https://github.com/tlcstoryworks/writer-tools/issues)
 A good rule of thumb:
 
 > **Discussions are for conversation. Issues are for actionable work.**
@@ -126,7 +124,7 @@ Some pages may not exist yet. That's okay! The wiki will grow alongside the tool
 
 ## ❤️ Support the project
 
-If you find these tools useful and would like to help support their development, you can [[sponsor TLC Storyworks](https://github.com/sponsors/tlcstoryworks)](https://github.com/sponsors/tlcstoryworks).
+If you find these tools useful and would like to help support their development, you can [[sponsor TLC Storyworks](https://github.com/sponsors/tlcstoryworks).
 
 You can also help simply by using the tools, reporting problems, sharing ideas, or telling other writers about them.
 
