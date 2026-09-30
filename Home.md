@@ -124,7 +124,7 @@ Some pages may not exist yet. That's okay! The wiki will grow alongside the tool
 
 ## ❤️ Support the project
 
-If you find these tools useful and would like to help support their development, you can [[sponsor TLC Storyworks](https://github.com/sponsors/tlcstoryworks).
+If you find these tools useful and would like to help support their development, you can [sponsor TLC Storyworks](https://github.com/sponsors/tlcstoryworks).
 
 You can also help simply by using the tools, reporting problems, sharing ideas, or telling other writers about them.
 
